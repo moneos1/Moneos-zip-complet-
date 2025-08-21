@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staking - Moneos</title>
+  <link rel="stylesheet" href="staking.css">
+</head>
+<body>
+  <header>
+    <h1>Staking Moneos</h1>
+    <nav>
+      <button onclick="location.href='dashboard.html'">📊 Dashboard</button>
+      <button onclick="location.href='accueil.html'">🏠 Accueil</button>
+      <button onclick="logout()">🚪 Déconnexion</button>
+    </nav>
+  </header>
+  <main>
+    <section class="staking-form">
+      <h2>Stakez vos MO</h2>
+      <form onsubmit="event.preventDefault(); staker();">
+        <label for="amount">Montant à staker (MO) :</label><br>
+        <input type="number" id="amount" required><br><br>
+        <label for="duration">Durée du staking :</label><br>
+        <select id="duration">
+          <option value="28">28 jours</option>
+          <option value="60">60 jours</option>
+          <option value="90">90 jours</option>
+        </select><br><br>
+        <button type="submit">💸 Lancer le staking</button>
+      </form>
+    </section>
+    <section class="result">
+      <p id="resultMessage"></p>
+    </section>
+  </main>
+  <script src="staking.js"></script>
+</body>
+</html>

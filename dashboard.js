@@ -1,0 +1,1 @@
+document.getElementById("walletAddress").textContent = "0xABCD...1234";
